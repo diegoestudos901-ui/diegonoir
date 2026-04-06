@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../css/global.css">
+    <link rel="shortcut ico" href="favicon.ico" type="image/x-icon">
+    <title>Login</title>
+
+    <style>
+        :root {
+            --bg: #0f0f0f;
+            --bg2: #1a1a1a;
+            --border: #2a2a2a;
+            --gold: #ffd900;
+            --text: #ffffff;
+            --muted: #aaaaaa;
+        }
+
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--bg);
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        .login {
+            background: var(--bg2);
+            padding: 40px;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            width: 100%;
+            max-width: 500px;
+        }
+
+        .login__title {
+            color: var(--gold);
+            font-size: 4rem;
+            margin-bottom: 20px;
+            text-align: center;
+            font-family: var(--font)
+        }
+
+        .login__group {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 15px;
+        }
+
+        .login__label {
+            color: var(--muted);
+            font-size: 0.9rem;
+            margin-bottom: 5px;
+        }
+
+        .login__input {
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background: #111;
+            color: var(--text);
+            outline: none;
+            width: 100%;
+        }
+
+        .login__input:focus {
+            border-color: var(--gold);
+        }
+
+        .login__btn {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            background: var(--gold);
+            color: #000;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+            text-decoration: none;
+            font-size: 1.6rem;
+        }
+
+        .login__extra {
+            margin-top: 15px;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        .login__extra a {
+            color: var(--gold);
+            text-decoration: none;
+            color: var(--gold);
+        }
+
+        .login__extra {
+            color: var(--text);
+            font-size: 1.4rem;
+        }
+
+        .login__btn {
+            display: block;
+            margin-top: 20px;
+            text-align: center;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="login">
+        <h1 class="login__title">Login</h1>
+
+        <form>
+            <div class="login__group">
+                <label class="login__label">Email</label>
+                <input type="email" class="login__input" placeholder="Digite seu email">
+            </div>
+
+            <div class="login__group">
+                <label class="login__label">Senha</label>
+                <input type="password" class="login__input" placeholder="Digite sua senha">
+            </div>
+
+            <a class="login__btn" href="../painel-geral/painel-geral.html">Entrar</a>
+        </form>
+
+        <div class="login__extra">
+            <p>Não tem conta? <a href="#">Cadastrar</a></p>
+        </div>
+    </div>
+
+</body>
+</html>

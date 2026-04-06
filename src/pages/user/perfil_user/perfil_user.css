@@ -1,0 +1,235 @@
+body {
+    overflow: hidden;
+}
+
+.main {
+    padding: 50px 0px;
+    margin-top: 80px;
+}
+.header__perfil {
+    font-size: 30px;
+    color: var(--gold);
+}
+
+.header__perfil-text {
+    color: var(--muted);
+    font-size: 1.6rem;
+}
+
+.main__content {
+    display: flex;
+    height: calc(100vh - 80px);
+    gap: 30px;
+}
+
+.sandbar {
+    background-color: var(--bg2);
+    height: 100%;
+    border: 2px solid var(--border);
+    border-radius: 10px;
+    min-width: 280px;
+    padding: 30px;
+}
+
+.sandbar__title {
+    color: var(--muted);
+    font-size: 2rem;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.sandbar__list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 1.6rem;
+    color: var(--muted);
+    list-style-type: none;
+}
+
+.sandbar__link {
+    padding: 10px 15px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+.active {
+    background-color: var(--bg3);
+    border: 1px solid var(--border);
+    color: var(--gold);
+}
+
+.content {
+  overflow: auto;
+  padding: 30px;
+  padding-bottom: 150px;
+  flex: 1;
+}
+
+.content::-webkit-scrollbar {
+  width: 5px;
+}
+
+.content::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+.content::-webkit-scrollbar-thumb {
+  background: var(--gold);
+  border-radius: 100%;
+}
+
+.content::-webkit-scrollbar-thumb:hover {
+  background: var(--border);
+}
+
+
+.content__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.content__title {
+    font-size: 4rem;
+    color: var(--text);
+    font-family: var(--font);
+    font-style: italic;
+}
+
+.content__bem-vindo {
+    color: var(--muted);
+    font-size: 1.6rem;
+    margin-top: 10px;
+}
+
+.content__link {
+    background-color: var(--gold);
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 1.6rem;
+}
+
+/* ─── TABELA ─── */
+.table-wrapper {
+  border: 1px solid #2a2a2a;
+  border-radius: 8px;
+  overflow: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #141414;
+}
+
+/* ─── CABEÇALHO ─── */
+thead tr {
+  border-bottom: 1px solid #2a2a2a;
+}
+
+thead th {
+  padding: 14px 16px;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #666;
+  text-align: left;
+}
+
+/* ─── LINHAS ─── */
+tbody tr {
+  border-bottom: 1px solid #1e1e1e;
+  transition: background 0.15s;
+}
+
+tbody tr:last-child {
+  border-bottom: none;
+}
+
+tbody tr:hover {
+  background: #1a1a1a;
+}
+
+tbody td {
+  padding: 18px 16px;
+  font-size: 14px;
+  color: #d0d0d0;
+}
+
+/* ─── SERVIÇO (negrito) ─── */
+.td-servico {
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* ─── BADGE CONFIRMADO ─── */
+.badge-confirmado {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid #2e7d4f;
+  background: transparent;
+  color: #4caf7d;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* ─── BOTÃO CANCELAR ─── */
+.btn-cancelar {
+  padding: 6px 16px;
+  border-radius: 6px;
+  border: 1px solid #3a3a3a;
+  background: transparent;
+  color: #d0d0d0;
+  font-size: 13px;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.btn-cancelar:hover {
+  border-color: #666;
+  color: #fff;
+}
+
+.content__ultimo-agendamento {
+    margin-top: 30px;
+    background-color: var(--bg2);
+    padding: 15px;
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    color: var(--gold);
+    font-size: 1.6rem;
+}
+
+.content__table-title {
+    margin-top: 40px;
+    font-size: 1.6rem;
+    color: var(--muted);
+    margin-bottom: 10px;
+    font-weight: bolder;
+}
+
+@media (max-width: 900px) {
+  .main__content {
+    flex-direction: column;
+  }
+
+  body {
+    overflow: auto;
+  }
+
+  .content {
+    overflow: visible;
+    padding: 0px 0px 50px 0px;
+  }
+
+  .content__header {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+}

@@ -1,0 +1,27 @@
+.main {
+    border-bottom: 1px solid var(--border);
+    padding: 50px 0px;
+    margin-top: 80px;
+}
+
+.servicos__title {
+    color: var(--gold);
+    font-size: 2rem;
+    font-family: var(--font);
+    margin-top: 40px;
+}
+
+.servicos-destaque__box {
+    margin-top: 20px;
+}
+
+.servicos-destaque__card-link-destaque {
+    background-color: var(--gold);
+    color: black;
+}
+
+
+
+.header__nav-mobiler-2 {
+    margin-bottom: 80px;
+}

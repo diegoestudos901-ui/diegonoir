@@ -1,0 +1,102 @@
+
+.main {
+    border-bottom: 1px solid var(--border);
+    padding: 50px 0px;
+    margin-top: 80px;
+}
+
+.formulario {
+    background-color: var(--bg2);
+    padding: 40px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    margin: 0 auto;
+    width: 100%;
+    max-width: 500px;
+}
+
+.formulario-icon-sucess {
+    font-size: 3rem;
+    background-color: rgba(0, 128, 0, 0.345);
+    width: fit-content;
+    padding: 15px;
+    border-radius: 50%;
+    margin: 0 auto;
+}
+
+.formulario-title-sucess {
+    font-size: 2.5rem;
+    font-family: var(--font);
+    color: var(--text);
+    text-align: center;
+    margin-top: 20px;
+}
+
+.formulario-title-desc {
+    font-size: 1.6rem;
+    color: var(--muted);
+    text-align: center;
+    margin-top: 20px;
+}
+
+.formulario-infos {
+    background-color: var(--bg3);
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 40px;
+}
+
+.formulario-info-card {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0px;
+    border-bottom: 1px solid var(--border);
+    align-items: center;
+}
+
+.formulario-info-card-acc {
+    color: var(--muted);
+    font-size: 1.6rem;
+}
+
+.formulario-info-card-desc {
+    color: var(--text);
+    font-size: 1.6rem;
+}
+
+.formulario__email {
+    background-color: var(--bg3);
+    border: 1px solid var(--border);
+    padding: 20px;
+    color: var(--gold);
+    font-size: 1.6rem;
+    text-align: center;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.formulario__actions {
+    display: flex;
+    gap: 10px;
+}
+
+.formulario__a {
+    padding: 15px 20px;
+    border-radius: 10px;
+    flex: 1;
+    text-align: center;
+    margin-top: 20px;
+    background-color: var(--gold);
+    font-size: 1.4rem;
+    display: inline-block;
+    text-decoration: none;
+    color: black;
+}
+
+.formulario__a-des {
+    border: 1px solid var(--border);
+    background-color: transparent;
+    color: white;
+    text-decoration: none;
+}

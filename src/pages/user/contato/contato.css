@@ -1,0 +1,124 @@
+.main {
+    border-bottom: 1px solid var(--border);
+    padding: 50px 0px;
+    margin-top: 80px;
+}
+
+.contato {
+    margin-top: 40px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.contato__localizacao {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex: 1;
+    min-width: 200px
+}
+
+.contato__localizacao-box {
+    padding: 20px;
+    background-color: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    width: 100%;
+}
+
+.contato__localizacao-img {
+    border-radius: 10px;
+    width: 100%;
+}
+
+.contato__localizacao-info {
+    background-color: var(--bg2);
+    border: 1px solid var(--border);
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex: 1;
+}
+
+.contato__localizacao-card-title {
+    font-size: 1.6rem;
+    color: var(--text)
+}
+
+.contato__localizacao-card-text {
+    color: var(--muted);
+    font-size: 1.4rem;
+}
+
+.conatato__form {
+    background-color: var(--bg3);
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid var(--border); 
+    flex: 1;
+}
+
+.conatato__form-title {
+    font-size: 4rem;
+    color: var(--text);
+    font-family: var(--font);
+    font-style: italic;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.conatato__form-label {
+    font-size: 1.4rem;
+    color: var(--muted);
+    margin-top: 20px;
+}
+
+.conatato__form-input {
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: transparent;
+    margin-top: 5px;
+    border: 2px solid var(--border);
+}
+
+.conatato__form-select {
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: transparent;
+    margin-top: 5px;
+    border: 2px solid var(--border);
+    color: var(--muted);
+}
+
+.conatato__form-textarea {
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: transparent;
+    margin-top: 5px;
+    border: 2px solid var(--border);
+    color: var(--muted);
+}
+
+.conatato__form-btn {
+    padding: 15px 20px;
+    text-align: left;
+    background-color: var(--gold);
+    border: none;
+    margin-top: 20px;
+    border-radius: 10px;
+    font-size: 1.6rem;
+}
+
+.header__nav-mobiler-2 {
+    margin-bottom: 80px;
+}

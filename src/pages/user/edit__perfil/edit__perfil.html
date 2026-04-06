@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../css/global.css">
+    <link rel="stylesheet" href="edit__perfil.css">
+    <title>NoirStudio - Usuario</title>
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header__content">
+            <a class="logo"><span class="logo-destaque">Noir</span>Studio</a>
+            <nav class="header__nav">
+                <ul class="header__list">
+                    <li class="header__item"><a class="header__link" href="../../../../index.html">Inicio</a></li>
+                    <li class="header__item"><a class="header__link" href="../servicos/servicos.html">Serviços</a></li>
+                    <li class="header__item"><a class="header__link" href="../agendamento/agendamento.html">Agendar</a></li>
+
+                    <i class="header__perfil bi bi-person-circle"></i>
+                    <span class="header__perfil-text">Sair</span>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container main__content">
+            <section class="sandbar">
+                <p class="sandbar__title">Area do Cliente</p>
+                <nav class="sandbar__nav">
+                    <ul class="sandbar__list">
+                        <li class="sandbar__item "><a class="sandbar__link" href="../perfil_user/perfil_user.html">Meus Agendamentos</a></li>
+                        <li class="sandbar__item"><a class="sandbar__link active" href="#">Meu Perfil</a></li>
+                        <li class="sandbar__item"><a class="sandbar__link" href="../agendamento/agendamento.html">Novo Agendamento</a></li>
+                        <li class="sandbar__item"><a class="sandbar__link" href="../../../../index.html">Sair</a></li>
+                    </ul>
+                </nav>
+            </section>
+
+            <section class="content">
+                <p class="content__title">Meu Perfil</p>
+                <div class="content__layouts">
+                    <section class="content__column-1">
+                        <div class="column-1__perfil">
+                            <img class="column-1__perfil-photo" src="https://marketplace.canva.com/N2Y1c/MAEbiyN2Y1c/1/tl/canva-user-profile-avatar-MAEbiyN2Y1c.png" width="50"></img>
+                            <p class="column-1__perfil-name">Diego Alves</p>
+                            <p class="column-1__perfil-info">Cliente desde janeiro 2022</p>
+                            <div class="column-1__perfil-box-ava">
+                                <div class="column-1__perfil-box-ava-visits">
+                                    <p class="column-1__perfil-box-ava-visits-1">1</p>
+                                    <p class="column-1__perfil-box-ava-visits-2">Visistas</p>
+                                </div>
+
+                                <div class="column-1__perfil-box-ava-visits">
+                                    <p class="column-1__perfil-box-ava-visits-1">5</p>
+                                    <p class="column-1__perfil-box-ava-visits-2">Sua avaliação</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="column-1__favorito">
+                            <p class="column-1__favorito-title">Profissional favorito</p>
+                            <div class="column-1__favorito-infos">
+                                <p class="column-1__favorito-infos-name">Luiz Henrique</p>
+                                <p class="column-1__favorito-infos-visits">1 visitas juntos</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="content__column-2">
+                        <form class="column-1__form">
+                            <label class="column-1__form-label">Nome completo</label>
+                            <input class="column-1__form-input" placeholder="Diego Alves">
+
+                            <label class="column-1__form-label">E-MAIL</label>
+                            <input class="column-1__form-input" placeholder="diegoalves@email.com">
+
+                            <label class="column-1__form-label">Telefone</label>
+                            <input class="column-1__form-input" placeholder="(11) 9 8888-0000">
+
+                            <label class="column-1__form-label">Data de nascimento</label>
+                            <input class="column-1__form-input" placeholder="10/03/2009">
+
+                            <button class="column-1__form-btn">Salvar Alterações</button>
+                        </form>
+
+                        <div class="column-1__senha">
+                            <p class="column-1__senha-title">Alterar senha</p>
+
+                            <label class="column-1__form-label">Senha Atual</label>
+                            <input class="column-1__form-input" placeholder="********">
+
+                            <label class="column-1__form-label">Nova senha</label>
+                            <input class="column-1__form-input" placeholder="********">
+
+                            <label class="column-1__form-label">Confirmar nova senha</label>
+                            <input class="column-1__form-input" placeholder="********">
+                            <button class="column-1__form-btn">Salvar Alterações</button>
+                        </div>
+                    </section>
+                </div>
+            </section>
+        </div>
+    </main>
+</body>
+
+</html>

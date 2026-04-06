@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../css/global.css">
+    <link rel="stylesheet" href="agendamento.css">
+    <title>NoirStudio - Usuario</title>
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header__content">
+            <a class="logo"><span class="logo-destaque">Noir</span>Studio</a>
+            <nav class="header__nav">
+                <ul class="header__list">
+                    <li class="header__item"><a class="header__link" href="../../../../index.html">Inicio</a></li>
+                    <li class="header__item"><a class="header__link" href="../servicos/servicos.html">Serviços</a></li>
+                    <li class="header__item"><a class="header__link" href="../agendamento/agendamento.html">Agendar</a>
+                    </li>
+
+                    <i class="header__perfil bi bi-person-circle"></i>
+                    <span class="header__perfil-text">Sair</span>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container main__content">
+            <section class="sandbar">
+                <p class="sandbar__title">Area do Cliente</p>
+                <nav class="sandbar__nav">
+                    <ul class="sandbar__list">
+                        <li class="sandbar__item"><a class="sandbar__link " href="../perfil_user/perfil_user.html">Meus
+                                Agendamentos</a></li>
+                        <li class="sandbar__item"><a class="sandbar__link" href="../edit__perfil/edit__perfil.html">Meu
+                                Perfil</a></li>
+                        <li class="sandbar__item"><a class="sandbar__link active" href="#">Novo Agendamento</a></li>
+                        <li class="sandbar__item"><a class="sandbar__link" href="../../../../index.html">Sair</a></li>
+                    </ul>
+                </nav>
+            </section>
+
+            <section class="content">
+                <p class="content__title">Agendar Serviço</p>
+                <div class="content__1-layout">
+                    <div class="content__1">
+                        <div class="content__1-card">
+                            <p class="content__1-title">1. Escolha o serviço</p>
+                            <select class="content__1-cortes content__1-input">
+                                <option disabled>✂️ Cortes de Cabelo</option>
+                                <option value="cabelo">Cabelo — R$ 30,00</option>
+                                <option value="corte_penteado">Corte + Penteado — R$ 50,00</option>
+
+                                <option disabled>🧔 Barba</option>
+                                <option value="barba">Barba — R$ 20,00</option>
+
+                                <option disabled>👁️ Sobrancelha</option>
+                                <option value="sobrancelha">Sobrancelha — R$ 10,00</option>
+
+                                <option disabled>🔥 Combos</option>
+                                <option value="cabelo_sobrancelha">Cabelo + Sobrancelha — R$ 40,00</option>
+                                <option value="cabelo_barba">Cabelo + Barba — R$ 55,00</option>
+                                <option value="cabelo_barba_sobrancelha">Cabelo + Barba + Sobrancelha — R$ 65,00
+                                </option>
+                                <option value="completo">Cabelo + Barba + Penteado + Sobrancelha — R$ 80,00</option>
+
+                                <option disabled>💇 Penteados</option>
+                                <option value="penteado_selado">Penteado dimil, selado — R$ 20,00</option>
+                                <option value="penteado_simples">Penteado escovado simples — R$ 10,00</option>
+                                <option value="penteado_pezinho">Penteado + pezinho — R$ 25,00</option>
+
+                                <option disabled>🧪 Química / Tratamentos</option>
+                                <option value="alisamento">Alisamento + corte — R$ 45,00</option>
+                                <option value="progressiva">Progressiva + corte — R$ 80,00</option>
+                                <option value="platinado">Platinado a.p — R$ 80,00</option>
+                                <option value="luzes">Luzes a.p — R$ 65,00</option>
+
+                                <option disabled>🧼 Cuidados</option>
+                                <option value="limpeza_pele">Limpeza de pele — R$ 25,00</option>
+                            </select>
+                        </div>
+                        <div class="content__1-card">
+                            <p class="content__1-title">1. Escolha a data</p>
+                            <input class="content__1-data content__1-input" type="date" id="data" name="data">
+                        </div>
+                        <div class="content__1-card">
+                            <p class="content__1-title">1. Escolha o horario</p>
+                            <div class="content__1-hours-box">
+                                <span class="content__1-hours-card">09:00</span>
+                                <span class="content__1-hours-card">09:30</span>
+                                <span class="content__1-hours-card">10:00</span>
+                                <span class="content__1-hours-card">10:30</span>
+                                <span class="content__1-hours-card">11:00</span>
+                                <span class="content__1-hours-card">11:30</span>
+                                <span class="content__1-hours-card">12:00</span>
+                                <span class="content__1-hours-card">12:30</span>
+                                <span class="content__1-hours-card">13:00</span>
+                                <span class="content__1-hours-card">13:30</span>
+                                <span class="content__1-hours-card">14:00</span>
+                                <span class="content__1-hours-card">14:30</span>
+                                <span class="content__1-hours-card">15:00</span>
+                                <span class="content__1-hours-card">15:30</span>
+                                <span class="content__1-hours-card">16:00</span>
+                                <span class="content__1-hours-card">16:30</span>
+                                <span class="content__1-hours-card">17:00</span>
+                                <span class="content__1-hours-card">17:30</span>
+                                <span class="content__1-hours-card">18:00</span>
+                                <span class="content__1-hours-card">18:30</span>
+                                <span class="content__1-hours-card">19:00</span>
+                                <span class="content__1-hours-card">19:30</span>
+                                <span class="content__1-hours-card">20:00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content__2">
+                        <div class="content__1-card">
+                            <p class="content__1-title">4. Profissional</p>
+                            <div class="content__2-barber-box">
+                                <div class="content__2-barber-card">
+                                    <input class="column-1__favorito-infos-tt" type="radio" name="sexo"
+                                        value="masculino">
+                                    <p class="content__1-hours-card-foto">👨‍🦱</p>
+                                    <div class="content__1-hours-card-infos">
+                                        <p class="content__1-hours-card-infos-name">Luiz Henrique</p>
+                                        <p class="content__1-hours-card-infos-desc">Barbeiro</p>
+                                    </div>
+                                </div>
+                                <div class="content__2-barber-card">
+                                    <input class="column-1__favorito-infos-tt" type="radio" name="sexo">
+                                    <p class="content__1-hours-card-foto">👨‍🦱</p>
+                                    <div class="content__1-hours-card-infos">
+                                        <p class="content__1-hours-card-infos-name">Fernando Torres</p>
+                                        <p class="content__1-hours-card-infos-desc">Barbeiro</p>
+                                    </div>
+                                </div>
+                                <div class="content__2-barber-card">
+                                    <input class="column-1__favorito-infos-tt" type="radio" name="sexo">
+                                    <p class="content__1-hours-card-foto">👨‍🦱</p>
+                                    <div class="content__1-hours-card-infos">
+                                        <p class="content__1-hours-card-infos-name">Gustavo Freitas</p>
+                                        <p class="content__1-hours-card-infos-desc">Barbeiro</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="content__1-card">
+                            <p class="content__1-title">5. Seus dados</p>
+                            <form class="content__1-form">
+                                <label class="content__1-label">Nome</label>
+                                <input class="content__1-input" placeholder="Seu nome completo">
+                                <label class="content__1-label">Telefone</label>
+                                <input class="content__1-input" placeholder="(11) 9 0000-0000">
+                                <label class="content__1-label" for="msg">Mensagem:</label>
+                                <textarea class="content__1-input"
+                                    name="mensagem">Alguma preferencia ou informações importante..</textarea>
+                            </form>
+                        </div>
+                        <div class="content__1-card">
+                            <p class="content__1-card-pag-title">Resumo do Agendamento</p>
+                            <div class="content__1-card-pag-infos">
+                                <p class="content__1-card-pag-infos-type">Serviço</p>
+                                <p class="content__1-card-pag-infos-res">Cabelo + Barba</p>
+                            </div>
+
+                            <div class="content__1-card-pag-infos">
+                                <p class="content__1-card-pag-infos-type">Data</p>
+                                <p class="content__1-card-pag-infos-res">25/03/2026</p>
+                            </div>
+
+                            <div class="content__1-card-pag-infos">
+                                <p class="content__1-card-pag-infos-type">Horário</p>
+                                <p class="content__1-card-pag-infos-res">14:30</p>
+                            </div>
+
+                            <div class="content__1-card-pag-infos">
+                                <p class="content__1-card-pag-infos-type">Barbeiro</p>
+                                <p class="content__1-card-pag-infos-res">Luiz Henrique</p>
+                            </div>
+
+                            <div class="content__1-card-pag-infos">
+                                <p class="content__1-card-pag-infos-type">Valor</p>
+                                <p class="content__1-card-pag-infos-res">R$ 55,00</p>
+                            </div>
+                            <a class="content__1-card-btn" href="../agendamento__sucesso/agendamento__sucesso.html">Confirmar Agendamento -></a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+</body>
+
+</html>

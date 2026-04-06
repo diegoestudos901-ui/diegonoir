@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../css/global.css">
+    <link rel="stylesheet" href="perfil_user.css">
+    <title>NoirStudio - Usuario</title>
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header__content">
+            <a class="logo"><span class="logo-destaque">Noir</span>Studio</a>
+            <nav class="header__nav">
+                <ul class="header__list">
+                    <li class="header__item"><a class="header__link" href="../../../../index.html">Inicio</a></li>
+                    <li class="header__item"><a class="header__link" href="../servicos/servicos.html">Serviços</a></li>
+                    <li class="header__item"><a class="header__link" href="../agendamento/agendamento.html">Agendar</a></li>
+                    <i class="header__perfil bi bi-person-circle"></i>
+                    <span class="header__perfil-text">Sair</span>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container main__content">
+            <section class="sandbar">
+                <p class="sandbar__title">Area do Cliente</p>
+                <nav class="sandbar__nav">
+                    <ul class="sandbar__list">
+                        <li class="sandbar__item "><a class="sandbar__link active" href="#">Meus Agendamentos</a></li>
+                        <li class="sandbar__item"><a class="sandbar__link" href="../edit__perfil/edit__perfil.html">Meu Perfil</a></li>
+                        <li class="sandbar__item"><a class="sandbar__link" href="../agendamento/agendamento.html">Novo Agendamento</a></li>
+                        <li class="sandbar__item"><a class="sandbar__link" href="../../../../index.html">Sair</a></li>
+                    </ul>
+                </nav>
+            </section>
+
+            <section class="content">
+                <div class="content__header">
+                    <div class="content__header-text">
+                        <p class="content__title">Meus Agendamentos</p>
+                        <p class="content__bem-vindo">Olá, Diego! Bem-vindo de volta.</p>
+                    </div>
+                    <a class="content__link">+ Novo Agendamento</a>
+                </div>
+
+                <div class="content__ultimo-agendamento">Você tem 1 agendamento próximo — Amanhã às 14:30 com Luiz Henrique.</div>
+
+                <div class="content__table">
+                    <p class="content__table-title">Proximo</p>
+                    <div class="table-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Serviço</th>
+                                    <th>Data</th>
+                                    <th>Horário</th>
+                                    <th>Profissional</th>
+                                    <th>Status</th>
+                                    <th>Ação</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="td-servico">Corte Masculino</td>
+                                    <td>Amanhã</td>
+                                    <td>14:30</td>
+                                    <td>Luiz Henrique</td>
+                                    <td><span class="badge-confirmado">Confirmado</span></td>
+                                    <td><button class="btn-cancelar">Cancelar</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p class="content__table-title">Historico</p>
+                    <div class="table-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Serviço</th>
+                                    <th>Data</th>
+                                    <th>Profissional</th>
+                                    <th>Valor</th>
+                                    <th>Avaliação</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Cabelo</td>
+                                    <td>15/12/2024</td>
+                                    <td>Luiz Henrique</td>
+                                    <td class="td-valor">R$ 30</td>
+                                    <td><span class="stars">★★★★★</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../css/global.css">
+    <link rel="stylesheet" href="gerenciar-servico.css">
+    <title>NoirsStudio - Admin</title>
+</head>
+
+<body>
+    <header class="header">
+        <div class="header__content container">
+            <a class="logo"><span class="logo-destaque">Noir</span>Studio</a>
+            <div class="header__infos">
+                <a class="header__link" href="../../../../index.html">Ver Site</a>
+                <div class="header__login">
+                    <img class="header__img"
+                        src="https://marketplace.canva.com/N2Y1c/MAEbiyN2Y1c/1/tl/canva-user-profile-avatar-MAEbiyN2Y1c.png">
+                    <p class="header__name">Luiz Henrique - ADM</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="main__content container">
+            <div class="sandbar">
+                <p class="sandbar__title">Administração</p>
+                <ul class="sandbar__list">
+                    <li class="sandbar__item"><a class="sandbar__link" href="../painel-geral/painel-geral.html">Painel Geral</a></li>
+                    <li class="sandbar__item"><a class="sandbar__link " href="../gerenciar-agenda/gerenciar-agenda.html">Gerenciar Agenda</a></li>
+                    <li class="sandbar__item"><a class="sandbar__link active" href="#">Gerenciar Serviços</a></li>
+                    <li class="sandbar__item"><a class="sandbar__link" href="../../../../index.html">Ver Site</a></li>
+                    <li class="sandbar__item"><a class="sandbar__link" href="../../../../index.html">Sair</a></li>
+                </ul>
+            </div>
+
+            <div class="box">
+
+                <div class="topo">
+                    <h2>Gerenciar serviços</h2>
+                    <button class="btn">+ Novo serviço</button>
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Serviço</th>
+                            <th>Categoria</th>
+                            <th>Duração</th>
+                            <th>Preço</th>
+                            <th>Status</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Corte Clássico</td>
+                            <td><span class="tag">Masculino</span></td>
+                            <td>45 min</td>
+                            <td class="preco">R$ 65</td>
+                            <td><span class="ativo">Ativo</span></td>
+                            <td>
+                                <button class="edit">Editar</button>
+                                <button class="off">Desativar</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Corte + Barba</td>
+                            <td><span class="tag">Masculino</span></td>
+                            <td>75 min</td>
+                            <td class="preco">R$ 95</td>
+                            <td><span class="ativo">Ativo</span></td>
+                            <td>
+                                <button class="edit">Editar</button>
+                                <button class="off">Desativar</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Corte Feminino</td>
+                            <td><span class="tag">Feminino</span></td>
+                            <td>60 min</td>
+                            <td class="preco">R$ 95</td>
+                            <td><span class="ativo">Ativo</span></td>
+                            <td>
+                                <button class="edit">Editar</button>
+                                <button class="off">Desativar</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Balayage / Mechas</td>
+                            <td><span class="tag">Coloração</span></td>
+                            <td>180 min</td>
+                            <td class="preco">R$ 250</td>
+                            <td><span class="ativo">Ativo</span></td>
+                            <td>
+                                <button class="edit">Editar</button>
+                                <button class="off">Desativar</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Hidratação Profunda</td>
+                            <td><span class="tag">Tratamentos</span></td>
+                            <td>45 min</td>
+                            <td class="preco">R$ 85</td>
+                            <td><span class="ativo">Ativo</span></td>
+                            <td>
+                                <button class="edit">Editar</button>
+                                <button class="off">Desativar</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Pacote VIP</td>
+                            <td><span class="tag">Especial</span></td>
+                            <td>120 min</td>
+                            <td class="preco">R$ 320</td>
+                            <td><span class="inativo">Inativo</span></td>
+                            <td>
+                                <button class="edit">Editar</button>
+                                <button class="on">Ativar</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

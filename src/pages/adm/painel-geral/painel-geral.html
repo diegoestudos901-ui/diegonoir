@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../css/global.css">
+    <link rel="stylesheet" href="painel-geral.css">
+    <title>NoirsStudio - Admin</title>
+</head>
+
+<body>
+    <header class="header">
+        <div class="header__content container">
+            <a class="logo"><span class="logo-destaque">Noir</span>Studio</a>
+            <div class="header__infos">
+                <a class="header__link" href="../../../../index.html">Ver Site</a>
+                <div class="header__login">
+                    <img class="header__img"
+                        src="https://marketplace.canva.com/N2Y1c/MAEbiyN2Y1c/1/tl/canva-user-profile-avatar-MAEbiyN2Y1c.png">
+                    <p class="header__name">Luiz Henrique - ADM</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="main__content container">
+            <div class="sandbar">
+                <p class="sandbar__title">Administração</p>
+                <ul class="sandbar__list">
+                    <li class="sandbar__item"><a class="sandbar__link active" href="#">Painel Geral</a></li>
+                    <li class="sandbar__item"><a class="sandbar__link"
+                            href="../gerenciar-agenda/gerenciar-agenda.html">Gerenciar Agenda</a></li>
+                    <li class="sandbar__item"><a class="sandbar__link"
+                            href="../gerenciar-serviço/gerenciar-servico.html">Gerenciar Serviços</a></li>
+                    <li class="sandbar__item"><a class="sandbar__link" href="../../../../index.html">Ver Site</a></li>
+                    <li class="sandbar__item"><a class="sandbar__link" href="../../../../index.html">Sair</a></li>
+                </ul>
+            </div>
+
+            <div class="conteudo">
+                <p class="conteudo__title">Painel geral</p>
+                <p class="conteudo__desc">Março 2025</p>
+                <div class="conteudo__painel">
+
+                    <div class="painel__box">
+                        <p class="painel__title">12</p>
+                        <p class="painel__desc">Agendamentos Hoje</p>
+                    </div>
+
+                    <div class="painel__box">
+                        <p class="painel__title">8</p>
+                        <p class="painel__desc">Confirmados</p>
+                    </div>
+
+                    <div class="painel__box">
+                        <p class="painel__title">3</p>
+                        <p class="painel__desc">Em Andamento</p>
+                    </div>
+
+                    <div class="painel__box">
+                        <p class="painel__title">1</p>
+                        <p class="painel__desc">Pendentes</p>
+                    </div>
+
+                </div>
+
+                <div class="layout">
+                    <div class="prox-agendas">
+                        <p class="prox-agendas-title">Próximos agendamentos — hoje</p>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Horario</th>
+                                    <th>Cliente</th>
+                                    <th>Serviço</th>
+                                    <th>Profissional</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>09:00</td>
+                                    <td>Lucas Almeida</td>
+                                    <td>Cabelo</td>
+                                    <td>Luiz Henrique Gustavo Freitas</td>
+                                    <td class="confirmado">
+                                        <p>Confirmado</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>10:30</td>
+                                    <td>Gabriel Souza</td>
+                                    <td>Cabelo + Barba</td>
+                                    <td>Fernando Torres</td>
+                                    <td class="andamento">
+                                        <p>Em andamento</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>13:00</td>
+                                    <td>Rafael Martins</td>
+                                    <td>Cabelo + Sobrancelha</td>
+                                    <td>Luiz Henrique Gustavo Freitas</td>
+                                    <td class="agendado">
+                                        <p>Agendado</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>15:30</td>
+                                    <td>Bruno Carvalho</td>
+                                    <td>Barba</td>
+                                    <td>Fernando Torres</td>
+                                    <td class="concluido">
+                                        <p>Concluído</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>18:00</td>
+                                    <td>Pedro Henrique</td>
+                                    <td>Corte + Penteado</td>
+                                    <td>Fernando Torres</td>
+                                    <td class="agendado">
+                                        <p>Agendado</p>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="servicos__pop">
+                        <p class="servicos__title">Serviços mais populares</p>
+
+                        <div class="servicos__card">
+                            <div class="servicos__card-box">
+                                <p class="servicos__card-box-title">Cabelo + Barba</p>
+                                <p class="servicos__card-box-desc">6 agendamentos hoje</p>
+                            </div>
+                            <p class="servicos__card-box-price">R$ 330,00</p>
+                        </div>
+
+                        <div class="servicos__card">
+                            <div class="servicos__card-box">
+                                <p class="servicos__card-box-title">Cabelo + Barba + Sobrancelha</p>
+                                <p class="servicos__card-box-desc">3 agendamentos hoje</p>
+                            </div>
+                            <p class="servicos__card-box-price">R$ 195,00</p>
+                        </div>
+
+                        <div class="servicos__card">
+                            <div class="servicos__card-box">
+                                <p class="servicos__card-box-title">Cabelo</p>
+                                <p class="servicos__card-box-desc">2 agendamentos hoje</p>
+                            </div>
+                            <p class="servicos__card-box-price">R$ 60,00</p>
+                        </div>
+
+                        <div class="servicos__card">
+                            <div class="servicos__card-box">
+                                <p class="servicos__card-box-title">Cabelo + Barba + Penteado + Sobrancelha</p>
+                                <p class="servicos__card-box-desc">1 agendamento hoje</p>
+                            </div>
+                            <p class="servicos__card-box-price">R$ 80,00</p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

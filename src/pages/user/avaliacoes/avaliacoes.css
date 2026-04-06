@@ -1,0 +1,63 @@
+.main {
+    border-bottom: 1px solid var(--border);
+    padding: 50px 0px;
+    margin-top: 80px;
+}
+
+.avaliacoes-dados {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.avaliacoes-dados__nota {
+    font-size: 10rem;
+    color: var(--gold);
+    font-family: var(--font);
+}
+
+.avaliacoes-dados__estrela-img {
+    margin-top: 10px;
+    width: 100px;
+}
+
+.avaliacoes-dados__text {
+    font-size: 1.6rem;
+    color: var(--muted);
+    margin-top: 10px;
+}
+
+.avaliacoes-dados__card {
+    display: flex;
+    gap: 10px;
+    color: white;
+}
+
+.avaliacoes-dados__estatisticas {
+    flex: 1;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 200px;
+}
+
+.barra {
+    background-color: var(--border);
+    flex: 1;
+    border-radius: 10px;
+    border-radius: 10px;
+}
+
+.avaliacoes-dados__card-representacao {
+    width: 70%;
+    height: 10px;
+    background-color: var(--gold);
+    border-radius: 10px;
+}
+
+.header__nav-mobiler-2 {
+    margin-bottom: 80px;
+}

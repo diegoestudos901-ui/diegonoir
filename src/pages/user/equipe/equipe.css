@@ -1,0 +1,10 @@
+.main {
+    border-bottom: 1px solid var(--border);
+    padding: 50px 0px;
+    margin-top: 80px;
+}
+
+.header__nav-mobiler-2 {
+    margin-bottom: 80px;
+}
+
